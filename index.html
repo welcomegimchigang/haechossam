@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>해초담은제주돈 용현본점 | 청산도 해초와 제주 흑돼지의 조화</title>
+  <meta name="description" content="푸른 바다 청산도에서 온 해초와 자연이 키운 제주 흑돼지의 조화. 특제 돌주물판 구이, 콜키지 무료, 24인 단체석 완비. 인천 미추홀구 용현동 해초담은제주돈 용현본점." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;600;700&family=Song+Myung&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 은은한 한지·먹색 텍스처 오버레이 -->
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- 스크롤 시 나타나는 상단 미니 고정 바 -->
+  <div class="sticky-bar" id="stickyBar" aria-hidden="true">
+    <div class="container sticky-bar__inner">
+      <a href="#top" class="sticky-bar__brand">
+        <span class="sticky-bar__title">해초담은 제주돈</span>
+        <span class="seal-stamp seal-stamp--sm" aria-hidden="true">豚</span>
+      </a>
+      <nav class="sticky-bar__nav" aria-label="빠른 이동">
+        <a href="#story">소개</a>
+        <a href="#menu">차림표</a>
+        <a href="#location">오시는 길</a>
+        <a href="#reviews">방문 후기</a>
+      </nav>
+      <div class="sticky-bar__actions">
+        <a href="tel:032-889-5297" class="btn-link-gold">032-889-5297</a>
+        <a href="https://map.naver.com/p/entry/place/2097635900?lng=126.6362627&lat=37.451626&placePath=%2Fhome&entry=plt&searchType=place" target="_blank" rel="noopener noreferrer" class="btn-bronze btn-bronze--sm">네이버 예약</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 중앙 액자형 컨테이너 (필경재 시그니처 구조) -->
+  <div class="page-shell" id="top">
+    <!-- 헤더: 필경재 스타일 좌상단 현판 로고 + 우측 간결한 안내 -->
+    <header class="site-header container">
+      <a href="#top" class="brand-mark" aria-label="해초담은제주돈 용현본점 홈">
+        <div class="brand-mark__row">
+          <span class="brand-mark__leaf" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M5 19C5 11.5 10.5 6 19 5C18.5 13.5 13 19 5 19Z" stroke="#6E9B6F" stroke-width="1.5" fill="rgba(78,125,80,0.28)" />
+              <path d="M5 19L14.5 9.5" stroke="#8FBC90" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-mark__sub">해초담은</span>
+          <span class="brand-mark__main">제주돈</span>
+          <span class="seal-stamp" title="돼지 돈">豚</span>
+        </div>
+        <p class="brand-mark__branch">인천 용현본점 · 청산도 해초 &amp; 제주 흑돼지</p>
+      </a>
+
+      <div class="header-meta">
+        <div class="header-meta__hours">
+          <span class="gold-label">OPEN</span>
+          <span>매일 16:00 ~ 04:00 <small>(일 24:00)</small></span>
+        </div>
+        <a href="tel:032-889-5297" class="header-meta__phone">032-889-5297</a>
+      </div>
+    </header>
+
+    <!-- 히어로 스테이지: 필경재 980px 액자형 프레임 + 좌측 세로쓰기 반투명 먹색 패널 -->
+    <section class="hero container" aria-label="대표 전경 및 소개">
+      <div class="hero-stage">
+        <div class="hero-slides" id="heroSlides">
+          <figure class="hero-slide is-active" data-index="0">
+            <img src="images/hero-grill.jpg" alt="특제 돌주물판 위에서 노릇하게 구워지는 제주 흑돼지와 고사리, 김치" />
+          </figure>
+          <figure class="hero-slide" data-index="1">
+            <img src="images/exterior-front.jpg" alt="해초담은제주돈 인천용현본점 딥그린 간판과 따뜻한 매장 외관" />
+          </figure>
+          <figure class="hero-slide" data-index="2">
+            <img src="images/table-spread.jpg" alt="특제 돌주물판에 구워지는 제주 흑돼지 특수부위와 묵은지, 고사리, 마늘" />
+          </figure>
+        </div>
+
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <!-- 필경재 시그니처: 좌측 반투명 먹색 세로쓰기 패널 -->
+        <div class="hero-overlay-panel">
+          <div class="hero-vertical-group">
+            <p class="vertical-poem" aria-label="푸른 바다 청산도에서 온 해초와 자연이 키운 제주돼지의 조화">
+              <span>푸른 바다 청산도에서 온 해초와</span>
+              <span>자연이 키운 제주돼지의 조화</span>
+            </p>
+            <div class="vertical-divider" aria-hidden="true"></div>
+            <div class="hero-panel-copy">
+              <p class="hero-eyebrow">INCHEON YONGHYEON</p>
+              <h1 class="hero-title">바다와 섬이 차린<br />자연의 한 상</h1>
+              <p class="hero-desc">
+                특제 돌주물판에 구워 깊은 풍미를 살린 제주 흑돼지와
+                청산도 해초, 정성껏 차린 제주식 밑반찬을 만나보세요.
+              </p>
+              <div class="hero-actions">
+                <a href="https://map.naver.com/p/entry/place/2097635900?lng=126.6362627&lat=37.451626&placePath=%2Fhome&entry=plt&searchType=place" target="_blank" rel="noopener noreferrer" class="btn-bronze">
+                  네이버 예약 · 길찾기
+                  <span class="circle-arrow" aria-hidden="true">›</span>
+                </a>
+                <a href="#menu" class="btn-outline">차림표 보기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 필경재 스타일 좌우 사각 슬라이드 버튼 -->
+        <button type="button" class="stage-arrow stage-arrow--prev" id="heroPrev" aria-label="이전 사진">‹</button>
+        <button type="button" class="stage-arrow stage-arrow--next" id="heroNext" aria-label="다음 사진">›</button>
+
+        <!-- 우측 하단 슬라이드 인디케이터 -->
+        <div class="hero-caption-box">
+          <span id="heroCaption">01 · 특제 돌주물판 제주 흑돼지 구이</span>
+          <div class="hero-dots" role="tablist" aria-label="메인 사진 선택">
+            <button type="button" class="hero-dot is-active" data-slide="0" aria-label="첫 번째 사진"></button>
+            <button type="button" class="hero-dot" data-slide="1" aria-label="두 번째 사진"></button>
+            <button type="button" class="hero-dot" data-slide="2" aria-label="세 번째 사진"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 필경재 시그니처: 비주얼 바로 아래 가로형 내비게이션 바 -->
+      <nav class="sub-nav" aria-label="주요 섹션 이동">
+        <ul class="sub-nav__list">
+          <li><a href="#story" class="sub-nav__link">해초담은 소개</a></li>
+          <li><a href="#menu" class="sub-nav__link">차림표 안내</a></li>
+          <li><a href="#location" class="sub-nav__link">오시는 길</a></li>
+          <li><a href="#reviews" class="sub-nav__link">블로그 · SNS 후기</a></li>
+        </ul>
+        <div class="sub-nav__perks">
+          <span>콜키지 무료</span>
+          <span class="dot-sep" aria-hidden="true">·</span>
+          <span>24인 단체석 · 대관</span>
+          <span class="dot-sep" aria-hidden="true">·</span>
+          <span>18시 이후 주차</span>
+        </div>
+      </nav>
+    </section>
+
+    <main>
+      <!-- SECTION 1: 해초담은 소개 (필경재 OVERVIEW 2단 분할 스타일) -->
+      <section class="section container" id="story">
+        <div class="section-head">
+          <div class="section-head__title-wrap">
+            <span class="section-en">OVERVIEW</span>
+            <span class="cloud-motif" aria-hidden="true">
+              <svg width="46" height="12" viewBox="0 0 46 12" fill="none">
+                <path d="M1 8.5C6 8.5 8 3 13 3C18 3 18 9 23 9C28 9 29 3 34 3C39 3 40 8.5 45 8.5" stroke="#C49A52" stroke-width="1" stroke-linecap="round" opacity="0.7" />
+              </svg>
+            </span>
+          </div>
+          <h2 class="section-ko">바다의 해초, 제주의 흑돼지를 품다</h2>
+        </div>
+
+        <div class="split-frame">
+          <div class="split-frame__text dark-panel">
+            <p class="story-lead">
+              “바다의 영향을 담은 해초와 특제 돌주물판에 구워 더 고소하고 깊은 풍미의 제주돼지가 만나, 건강하고 특별한 한 상을 완성합니다.”
+            </p>
+            <p class="story-body">
+              해초담은제주돈 용현본점은 프랜차이즈가 아닌, 한 상 한 상 정성을 담아 차려내는 단독 매장입니다.
+              청산도의 신선한 해초무침과 구운 고사리, 파김치, 갈치속젓을 두툼한 제주 흑돼지와 곁들이면
+              느끼함 없이 깔끔하고 깊은 감칠맛을 마지막 한 점까지 즐기실 수 있습니다.
+            </p>
+
+            <div class="pillars">
+              <article class="pillar-item">
+                <span class="pillar-num">一</span>
+                <div>
+                  <h3>청산도 신선 해초</h3>
+                  <p>바다 향 가득한 해초무침과 시원한 해초냉면으로 고기의 풍미를 한층 살려줍니다.</p>
+                </div>
+              </article>
+              <article class="pillar-item">
+                <span class="pillar-num">二</span>
+                <div>
+                  <h3>특제 돌주물판 구이</h3>
+                  <p>열 보존력이 뛰어난 넓은 돌주물판에서 제주 흑돼지 육즙을 가두고 고사리·김치와 함께 굽습니다.</p>
+                </div>
+              </article>
+              <article class="pillar-item">
+                <span class="pillar-num">三</span>
+                <div>
+                  <h3>정갈한 한 상과 여유</h3>
+                  <p>콜키지 무료(병수 제한 없음)와 24인 단체석으로 가족 외식부터 회식까지 편안하게 모십니다.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="split-frame__media">
+            <figure class="framed-photo">
+              <img src="images/exterior-side.jpg" alt="푸른 바다 청산도에서 온 해초와 자연이 키운 제주돼지의 조화 입간판과 매장 입구" />
+              <figcaption class="framed-photo__cap">
+                <span class="gold-label">용현본점</span>
+                <span>청산도 해초와 제주돼지의 조화</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- 핵심 혜택 3단 배너 -->
+        <div class="perk-strip" aria-label="매장 이용 혜택">
+          <div class="perk-card">
+            <span class="perk-card__tag">CORKAGE FREE</span>
+            <strong>콜키지 무료</strong>
+            <p>매장 판매 주류 제외, 병수 제한 없이 원하시는 주류를 편히 곁들이세요.</p>
+          </div>
+          <div class="perk-card">
+            <span class="perk-card__tag">SET BONUS</span>
+            <strong>한판 세트 김치찌개 포함</strong>
+            <p>제주 인기한판 set · 특수부위 set 주문 시 진한 김치찌개가 함께 제공됩니다.</p>
+          </div>
+          <div class="perk-card">
+            <span class="perk-card__tag">GROUP DINING</span>
+            <strong>단체석 · 대관 가능</strong>
+            <p>최대 24명까지 쾌적한 입식 홀에서 모임·회식을 진행하실 수 있습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: 차림표 (필경재 코스 상세 오버레이 + 정갈한 메뉴판) -->
+      <section class="section container" id="menu">
+        <div class="section-head">
+          <div class="section-head__title-wrap">
+            <span class="section-en">MENU</span>
+            <span class="cloud-motif" aria-hidden="true">
+              <svg width="46" height="12" viewBox="0 0 46 12" fill="none">
+                <path d="M1 8.5C6 8.5 8 3 13 3C18 3 18 9 23 9C28 9 29 3 34 3C39 3 40 8.5 45 8.5" stroke="#C49A52" stroke-width="1" stroke-linecap="round" opacity="0.7" />
+              </svg>
+            </span>
+          </div>
+          <h2 class="section-ko">차림표 안내</h2>
+        </div>
+
+        <!-- 필경재 sub02_02 오마주: 대표 한판 세트 스테이지 (좌측 세로쓰기 오버레이) -->
+        <div class="course-stage">
+          <img src="images/hero-grill.jpg" alt="제주 흑돼지 한판 구이" class="course-stage__bg" id="courseBg" />
+          <div class="course-stage__dim" aria-hidden="true"></div>
+
+          <div class="course-overlay">
+            <div class="course-overlay__title-col">
+              <div class="course-vertical-name" id="courseVerticalName">제주 인기한판</div>
+              <div class="course-price" id="coursePrice">60,000원</div>
+              <div class="course-weight" id="courseWeight">600g</div>
+            </div>
+            <div class="course-overlay__line" aria-hidden="true"></div>
+            <div class="course-overlay__detail-col">
+              <p class="course-badge" id="courseBadge">SIGNATURE SET 01</p>
+              <p class="course-summary" id="courseSummary">
+                해초담은제주돈의 대표 부위를 한 번에 즐기는 가장 인기 있는 한 상 구성입니다.
+              </p>
+              <ul class="course-items" id="courseItems">
+                <li>제주 오겹살 180g</li>
+                <li>제주 목등심 180g</li>
+                <li>꼬들살 120g</li>
+                <li>쫀득살 120g</li>
+                <li>김치찌개 포함</li>
+              </ul>
+              <div class="course-switcher" role="tablist" aria-label="대표 세트 전환">
+                <button type="button" class="course-tab is-active" data-course="popular">인기한판 set</button>
+                <button type="button" class="course-tab" data-course="special">특수부위 set</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-note-box">
+            <strong>사장님 추천 조합</strong>
+            <span>노릇한 흑돼지 + 구운 고사리 + 청산도 해초무침 + 갈치속젓</span>
+          </div>
+        </div>
+
+        <!-- 모바일/PC 가독성 중심 전체 차림표 탭 -->
+        <div class="menu-board dark-panel">
+          <div class="menu-tabs" role="tablist" aria-label="차림표 분류">
+            <button type="button" class="menu-tab is-active" data-tab="sets" role="tab" aria-selected="true">대표 세트</button>
+            <button type="button" class="menu-tab" data-tab="pork" role="tab" aria-selected="false">제주 흑돼지 · 특수부위</button>
+            <button type="button" class="menu-tab" data-tab="sides" role="tab" aria-selected="false">식사 · 주류</button>
+          </div>
+
+          <!-- 탭 1: 대표 세트 -->
+          <div class="menu-panel is-active" id="tab-sets" role="tabpanel">
+            <div class="menu-grid">
+              <div class="menu-row menu-row--featured">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>제주 인기한판 set</h3>
+                    <span class="menu-tag">대표</span>
+                  </div>
+                  <p>오겹살 180g + 목등심 180g + 꼬들살 120g + 쫀득살 120g + 김치찌개 (총 600g)</p>
+                </div>
+                <div class="menu-row__price">60,000원</div>
+              </div>
+              <div class="menu-row menu-row--featured">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>제주 특수부위 set</h3>
+                    <span class="menu-tag">인기</span>
+                  </div>
+                  <p>꼬들살 100g + 쫀득살 100g + 가브리살 100g + 항정살 100g + 김치찌개 (총 400g)</p>
+                </div>
+                <div class="menu-row__price">45,000원</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 탭 2: 제주 흑돼지 단품 -->
+          <div class="menu-panel" id="tab-pork" role="tabpanel">
+            <div class="menu-grid">
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>제주 오겹살</h3>
+                    <span class="menu-spec">180g</span>
+                  </div>
+                  <p>껍질의 쫄깃함과 꽉 찬 육즙이 어우러진 제주 대표 부위</p>
+                </div>
+                <div class="menu-row__price">19,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>제주 목등심</h3>
+                    <span class="menu-spec">180g</span>
+                  </div>
+                  <p>담백하고 부드러운 식감으로 해초무침과 최고의 조화</p>
+                </div>
+                <div class="menu-row__price">19,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>꼬들살</h3>
+                    <span class="menu-spec">180g</span>
+                  </div>
+                  <p>씹을수록 고소하고 탱글한 식감이 일품인 특수부위</p>
+                </div>
+                <div class="menu-row__price">18,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>쫀득살</h3>
+                    <span class="menu-spec">180g</span>
+                  </div>
+                  <p>이름 그대로 쫀득하고 진한 풍미를 느낄 수 있는 별미</p>
+                </div>
+                <div class="menu-row__price">18,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>가브리살</h3>
+                    <span class="menu-spec">150g</span>
+                  </div>
+                  <p>등심과 껍질 사이의 귀한 부위, 부드러운 육질</p>
+                </div>
+                <div class="menu-row__price">18,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>항정살</h3>
+                    <span class="menu-spec">150g</span>
+                  </div>
+                  <p>촘촘한 마블링과 아삭하게 씹히는 고소한 특수부위</p>
+                </div>
+                <div class="menu-row__price">21,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>제주흑돼지 냉동롤항정살</h3>
+                    <span class="menu-spec">150g</span>
+                  </div>
+                  <p>얇게 썰어 돌주물판에서 빠르게 구워 먹는 별미</p>
+                </div>
+                <div class="menu-row__price">15,000원</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 탭 3: 식사 · 주류 -->
+          <div class="menu-panel" id="tab-sides" role="tabpanel">
+            <div class="menu-grid">
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head">
+                    <h3>해초냉면</h3>
+                    <span class="menu-tag">시그니처</span>
+                  </div>
+                  <p>청산도 해초를 듬뿍 올려 시원하고 깔끔하게 마무리하는 별미</p>
+                </div>
+                <div class="menu-row__price">10,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head"><h3>물/비빔 냉면</h3></div>
+                  <p>고기와 곁들이기 좋은 깔끔한 냉면</p>
+                </div>
+                <div class="menu-row__price">7,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head"><h3>김치찌개</h3></div>
+                  <p>잘 익은 김치와 고기를 푹 끓여낸 깊은 국물</p>
+                </div>
+                <div class="menu-row__price">6,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head"><h3>짜파게티</h3></div>
+                  <p>계란후라이를 얹어 돌주물판에 즐기는 인기 사이드</p>
+                </div>
+                <div class="menu-row__price">5,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head"><h3>셀프볶음밥</h3></div>
+                  <p>돌주물판에 김치·김가루와 볶아 먹는 든든한 마무리</p>
+                </div>
+                <div class="menu-row__price">4,000원</div>
+              </div>
+              <div class="menu-row">
+                <div class="menu-row__info">
+                  <div class="menu-row__head"><h3>주류</h3></div>
+                  <p>소주·맥주 5,000원 / 한라산·청하 6,000원 / 복분자 15,000원 / 일품진로 25,000원</p>
+                </div>
+                <div class="menu-row__price">5,000원~</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: 오시는 길 (필경재 LOCATION & NOTICE 2단 분할 스타일) -->
+      <section class="section container" id="location">
+        <div class="section-head">
+          <div class="section-head__title-wrap">
+            <span class="section-en">LOCATION &amp; NOTICE</span>
+            <span class="cloud-motif" aria-hidden="true">
+              <svg width="46" height="12" viewBox="0 0 46 12" fill="none">
+                <path d="M1 8.5C6 8.5 8 3 13 3C18 3 18 9 23 9C28 9 29 3 34 3C39 3 40 8.5 45 8.5" stroke="#C49A52" stroke-width="1" stroke-linecap="round" opacity="0.7" />
+              </svg>
+            </span>
+          </div>
+          <h2 class="section-ko">오시는 길 및 이용 안내</h2>
+        </div>
+
+        <div class="split-frame split-frame--location">
+          <div class="split-frame__media">
+            <figure class="framed-photo framed-photo--location">
+              <img src="images/exterior-front.jpg" alt="해초담은제주돈 용현본점 외관" />
+              <div class="location-map-cta">
+                <p>인천 미추홀구 토금남로33번길 4, 1층 (용현동 토지금고 다이소 맞은편)</p>
+                <div class="location-btn-row">
+                  <a href="https://map.naver.com/p/entry/place/2097635900?lng=126.6362627&lat=37.451626&placePath=%2Fhome&entry=plt&searchType=place" target="_blank" rel="noopener noreferrer" class="btn-bronze">
+                    네이버 지도 보기
+                    <span class="circle-arrow" aria-hidden="true">›</span>
+                  </a>
+                  <a href="tel:032-889-5297" class="btn-outline">전화 문의</a>
+                </div>
+              </div>
+            </figure>
+          </div>
+
+          <div class="split-frame__text dark-panel info-panel">
+            <dl class="info-list">
+              <div class="info-item">
+                <dt>주소</dt>
+                <dd>
+                  <strong>인천 미추홀구 토금남로33번길 4, 1층</strong>
+                  <span>용현동 토지금고 다이소 맞은편 부근</span>
+                </dd>
+              </div>
+              <div class="info-item">
+                <dt>영업시간</dt>
+                <dd>
+                  <strong>월 ~ 토 · 16:00 ~ 04:00 (새벽 4시)</strong>
+                  <span>일요일 · 16:00 ~ 24:00 (자정)</span>
+                </dd>
+              </div>
+              <div class="info-item">
+                <dt>전화 예약</dt>
+                <dd>
+                  <a href="tel:032-889-5297" class="phone-highlight">032-889-5297</a>
+                  <span>안심번호 · 0507-1313-5297 / 네이버 예약 가능</span>
+                </dd>
+              </div>
+              <div class="info-item">
+                <dt>주차 안내</dt>
+                <dd>
+                  <strong>18시 이후 가게 앞 도로변 주차 가능</strong>
+                  <span>방문 전 전화 주시면 친절히 안내해 드립니다.</span>
+                </dd>
+              </div>
+              <div class="info-item">
+                <dt>단체 · 콜키지</dt>
+                <dd>
+                  <strong>단체석 24명 이하 · 대관 가능 · 콜키지 무료</strong>
+                  <span>매장 판매 주류 제외, 병수 제한 없음 · 유아의자·와이파이 구비</span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 4: 블로그 · SNS 방문 후기 (하단 배치) -->
+      <section class="section container" id="reviews">
+        <div class="section-head">
+          <div class="section-head__title-wrap">
+            <span class="section-en">REVIEWS &amp; SNS</span>
+            <span class="cloud-motif" aria-hidden="true">
+              <svg width="46" height="12" viewBox="0 0 46 12" fill="none">
+                <path d="M1 8.5C6 8.5 8 3 13 3C18 3 18 9 23 9C28 9 29 3 34 3C39 3 40 8.5 45 8.5" stroke="#C49A52" stroke-width="1" stroke-linecap="round" opacity="0.7" />
+              </svg>
+            </span>
+          </div>
+          <h2 class="section-ko">손님들이 남겨주신 이야기</h2>
+        </div>
+
+        <div class="review-grid">
+          <a href="https://blog.naver.com/abs23456/224443164903" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.10.16</span>
+            </div>
+            <h3 class="review-card__title">용현동 고깃집 추천, 새벽 4시까지 찾는 단골 맛집</h3>
+            <p class="review-card__excerpt">
+              “다시마채·꼬시래기·톳 3종 해초와 김·깻잎 쌈 조합이 일품. 기본 김치찌개부터 냉면까지 내 용현동 맛집으로 저장!”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">hyebbi’s Blog</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+
+          <a href="https://blog.naver.com/jeeheediary/224352430834" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.07.20</span>
+            </div>
+            <h3 class="review-card__title">고기집인데 음식이 다 맛있고 사장님도 친절한 곳</h3>
+            <p class="review-card__excerpt">
+              “내돈내산 가족 식사 후기. 해초 나물·파김치·시원한 김치찌개는 물론, 마무리 볶음밥과 해초 물회 냉면까지 신의 한 수.”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">lovely's 자유로운 일상</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+
+          <a href="https://blog.naver.com/jo22227/224344991298" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.07.13</span>
+            </div>
+            <h3 class="review-card__title">청산도 해초와 제주 흑돼지 조화가 대박인 본점</h3>
+            <p class="review-card__excerpt">
+              “모든 반찬과 파김치를 직접 담그는 요리 솜씨에 감탄. 김치찌개 집을 하셔도 될 정도로 맛있고 쫀득살·가브리살 육즙이 가득해요.”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">맛집 여행 럭키비키</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+
+          <a href="https://blog.naver.com/cafe_travel_log/224345208674" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.07.13</span>
+            </div>
+            <h3 class="review-card__title">100% 수제 반찬과 즐기는 쫄깃한 제주흑돼지 특수부위</h3>
+            <p class="review-card__excerpt">
+              “돌판에 구워 육즙을 가둔 특수부위와 새콤달콤한 해초무침 조합이 최고. 고깃집 볶음밥 중 제일 맛있었던 곳입니다.”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">히짱의 리뷰 로그</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+
+          <a href="https://blog.naver.com/suny0816/224342780545" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.07.10</span>
+            </div>
+            <h3 class="review-card__title">가족 모두 만족한 식사, 이 집의 킥은 직접 담근 파김치</h3>
+            <p class="review-card__excerpt">
+              “특수부위별 다채로운 식감과 청산도 해초 쌈의 산뜻함, 특히 파김치는 따로 사고 싶을 만큼 맛있어서 온 가족이 만족했어요.”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">써니다의 건강한 맛</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+
+          <a href="https://blog.naver.com/thdud6658/224333870516" target="_blank" rel="noopener noreferrer" class="review-card">
+            <div class="review-card__top">
+              <span class="review-badge">NAVER BLOG</span>
+              <span class="review-date">2026.07.02</span>
+            </div>
+            <h3 class="review-card__title">세심한 친절함과 정말 깔끔한 매장, 아기의자 완비</h3>
+            <p class="review-card__excerpt">
+              “예약 시 아기의자까지 미리 챙겨주시고 깔끔한 셀프바와 직접 만든 톳·다시마·꼬시래기 해초모듬이 인상적이었습니다.”
+            </p>
+            <div class="review-card__foot">
+              <span class="review-author">오늘도, 수호했어</span>
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- 블로그 전체보기 & 인스타그램 해시태그 연결 바 -->
+        <div class="sns-bar dark-panel">
+          <div class="sns-bar__text">
+            <span class="gold-label">MORE STORIES</span>
+            <p>네이버 플레이스 블로그 리뷰와 인스타그램 <strong>#해초담은제주돈</strong>에서 더 많은 방문 후기를 만나보세요.</p>
+          </div>
+          <div class="sns-bar__actions">
+            <a href="https://map.naver.com/p/entry/place/2097635900?lng=126.6362627&lat=37.451626&placePath=%2Freview%2Fugc&entry=plt&searchType=place" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              네이버 블로그 리뷰 더보기
+            </a>
+            <a href="https://www.instagram.com/explore/tags/%ED%95%B4%EC%B4%88%EB%8B%B4%EC%9D%80%EC%A0%9C%EC%A3%BC%EB%8F%88/" target="_blank" rel="noopener noreferrer" class="btn-bronze">
+              인스타그램 #해초담은제주돈
+              <span class="circle-arrow" aria-hidden="true">›</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 푸터: 필경재 시그니처 2단 수평선(1px solid #4F453D) 미니멀 푸터 -->
+    <footer class="site-footer container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span>해초담은제주돈 인천용현본점</span>
+          <span class="footer-sep">|</span>
+          <span>인천 미추홀구 토금남로33번길 4, 1층</span>
+          <span class="footer-sep">|</span>
+          <span>문의 <strong class="footer-phone">032-889-5297</strong></span>
+        </div>
+        <div class="footer-right">
+          COPYRIGHT © HAECHODAM JEJUDON. ALL RIGHTS RESERVED.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 모바일 하단 원터치 퀵바 -->
+  <div class="mobile-dock" aria-label="모바일 빠른 실행">
+    <a href="tel:032-889-5297" class="mobile-dock__btn">전화 문의</a>
+    <a href="https://map.naver.com/p/entry/place/2097635900?lng=126.6362627&lat=37.451626&placePath=%2Fhome&entry=plt&searchType=place" target="_blank" rel="noopener noreferrer" class="mobile-dock__btn mobile-dock__btn--primary">네이버 예약 · 길찾기</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
