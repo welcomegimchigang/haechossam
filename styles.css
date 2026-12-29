@@ -459,27 +459,8 @@ button {
   font-size: 0.9rem;
   color: #d4cdc4;
   line-height: 1.72;
-  margin-bottom: 24px;
+  margin-bottom: 0;
   word-break: keep-all;
-}
-
-.hero-actions {
-  display: flex;
-  gap: 8px;
-}
-
-.hero-actions .btn-bronze {
-  flex: 1.35;
-  padding: 11px 10px;
-  font-size: 0.83rem;
-  white-space: nowrap;
-}
-
-.hero-actions .btn-outline {
-  flex: 0.85;
-  padding: 11px 10px;
-  font-size: 0.83rem;
-  white-space: nowrap;
 }
 
 /* 좌우 사각 화살표 (필경재 스타일) */
@@ -1472,7 +1453,7 @@ button {
   .hero-stage {
     display: block;
     height: auto;
-    min-height: 460px;
+    min-height: 400px;
   }
 
   .hero-slides {
@@ -1493,30 +1474,18 @@ button {
   }
 
   .stage-arrow {
-    top: 34%;
+    top: 42%;
     width: 32px;
     height: 40px;
     font-size: 1.25rem;
-  }
-
-  .hero-caption-box {
-    top: auto;
-    bottom: 12px;
-    left: 14px;
-    right: 14px;
-    padding: 6px 12px;
-    font-size: 0.73rem;
-    justify-content: space-between;
-    background: rgba(14, 12, 10, 0.55);
-    backdrop-filter: blur(4px);
   }
 
   .hero-overlay-panel {
     position: relative;
     width: 100%;
     min-width: 0;
-    min-height: 460px;
-    padding: 56px 20px 66px;
+    min-height: 400px;
+    padding: 40px 20px 30px;
     border: none;
     background: transparent;
     align-items: flex-end;
@@ -1558,22 +1527,8 @@ button {
     font-size: 0.86rem;
     color: #f0ebe4;
     line-height: 1.65;
-    margin-bottom: 18px;
+    margin-bottom: 0;
     text-shadow: 0 1px 10px rgba(0, 0, 0, 0.88);
-  }
-
-  .hero-actions {
-    display: grid;
-    grid-template-columns: 1.35fr 0.85fr;
-    gap: 8px;
-  }
-
-  .hero-actions .btn-bronze,
-  .hero-actions .btn-outline {
-    min-height: 44px;
-    padding: 10px 8px;
-    font-size: 0.84rem;
-    backdrop-filter: blur(4px);
   }
 
   /* 비주얼 하단 3등분 균등 내비게이션 */

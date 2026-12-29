@@ -11,13 +11,6 @@
 
   // 2. 히어로 슬라이더 (필경재 메인 스테이지)
   const slides = Array.from(document.querySelectorAll('.hero-slide'));
-  const dots = Array.from(document.querySelectorAll('.hero-dot'));
-  const captionEl = document.getElementById('heroCaption');
-  const captions = [
-    '01 · 특제 돌주물판 제주 흑돼지 구이',
-    '02 · 해초담은제주돈 인천용현본점 외관',
-    '03 · 제주 흑돼지 특수부위와 묵은지·고사리 한판'
-  ];
 
   let currentSlide = 0;
   let slideTimer = null;
@@ -25,8 +18,6 @@
   const goToSlide = (index) => {
     currentSlide = (index + slides.length) % slides.length;
     slides.forEach((s, i) => s.classList.toggle('is-active', i === currentSlide));
-    dots.forEach((d, i) => d.classList.toggle('is-active', i === currentSlide));
-    if (captionEl) captionEl.textContent = captions[currentSlide];
   };
 
   const resetTimer = () => {
@@ -42,13 +33,6 @@
   document.getElementById('heroNext')?.addEventListener('click', () => {
     goToSlide(currentSlide + 1);
     resetTimer();
-  });
-
-  dots.forEach((dot) => {
-    dot.addEventListener('click', () => {
-      goToSlide(Number(dot.dataset.slide));
-      resetTimer();
-    });
   });
 
   // 모바일 터치 스와이프 지원 (히어로 슬라이더)
