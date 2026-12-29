@@ -1449,11 +1449,11 @@ button {
     display: none;
   }
 
-  /* 히어로: 전체 사진 배경 위에 멘트·버튼이 투명하게 얹히는 오버레이 스타일 */
+  /* 히어로: 전체 사진 배경 위에 멘트가 하단에 밀착되어 얹히는 오버레이 스타일 */
   .hero-stage {
     display: block;
     height: auto;
-    min-height: 400px;
+    min-height: 430px;
   }
 
   .hero-slides {
@@ -1467,14 +1467,14 @@ button {
     display: block;
     background: linear-gradient(
       180deg,
-      rgba(12, 10, 8, 0.22) 0%,
-      rgba(12, 10, 8, 0.46) 48%,
-      rgba(12, 10, 8, 0.82) 100%
+      rgba(12, 10, 8, 0.14) 0%,
+      rgba(12, 10, 8, 0.32) 45%,
+      rgba(12, 10, 8, 0.84) 100%
     );
   }
 
   .stage-arrow {
-    top: 42%;
+    top: 26%;
     width: 32px;
     height: 40px;
     font-size: 1.25rem;
@@ -1484,8 +1484,8 @@ button {
     position: relative;
     width: 100%;
     min-width: 0;
-    min-height: 400px;
-    padding: 40px 20px 30px;
+    min-height: 430px;
+    padding: 0 20px 14px;
     border: none;
     background: transparent;
     align-items: flex-end;
