@@ -76,6 +76,12 @@ img {
   max-width: 100%;
 }
 
+a,
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(196, 154, 82, 0.18);
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -1394,15 +1400,67 @@ button {
     padding-inline: 16px;
   }
 
+  .section {
+    padding-top: 52px;
+  }
+
+  .section-head {
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    gap: 8px;
+  }
+
+  .section-ko {
+    font-size: 1.24rem;
+  }
+
+  /* 상단 헤더 컴팩트화 */
   .site-header {
     flex-direction: column;
     align-items: flex-start;
-    padding-top: 22px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+    gap: 10px;
+  }
+
+  .brand-mark__sub {
+    font-size: 1.05rem;
+  }
+
+  .brand-mark__main {
+    font-size: 1.65rem;
+  }
+
+  .brand-mark__branch {
+    font-size: 0.74rem;
+    margin-top: 4px;
   }
 
   .header-meta {
-    align-items: flex-start;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
     text-align: left;
+  }
+
+  .header-meta__hours {
+    font-size: 0.76rem;
+    gap: 6px;
+  }
+
+  .header-meta__phone {
+    font-size: 0.9rem;
+  }
+
+  .sticky-bar__inner {
+    height: 52px;
+  }
+
+  .sticky-bar__title {
+    font-size: 1.02rem;
   }
 
   .sticky-bar__nav,
@@ -1410,82 +1468,316 @@ button {
     display: none;
   }
 
+  /* 히어로: 상단 선명한 고기 사진 + 하단 정갈한 먹색 카드 */
   .hero-stage {
+    display: flex;
+    flex-direction: column;
     height: auto;
-    min-height: 500px;
+    min-height: 0;
+  }
+
+  .hero-slides {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 240px;
+  }
+
+  .hero-vignette {
+    display: none;
+  }
+
+  .stage-arrow {
+    top: 120px;
+    width: 32px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .hero-caption-box {
+    top: 196px;
+    bottom: auto;
+    left: 10px;
+    right: 10px;
+    padding: 6px 12px;
+    font-size: 0.73rem;
+    justify-content: space-between;
   }
 
   .hero-overlay-panel {
     position: relative;
     width: 100%;
     min-width: 0;
-    min-height: 450px;
-    padding: 32px 22px 68px;
+    min-height: 0;
+    padding: 24px 18px 22px;
     border-right: none;
-    background: rgba(14, 12, 10, 0.7);
+    border-top: 1px solid rgba(196, 154, 82, 0.28);
+    background: linear-gradient(180deg, var(--panel-ink-soft) 0%, var(--panel-ink) 100%);
   }
 
   .hero-vertical-group {
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
   }
 
   .vertical-poem {
     writing-mode: horizontal-tb;
-    letter-spacing: 0.06em;
-    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    font-size: 0.82rem;
+    line-height: 1.55;
     white-space: normal;
   }
 
   .vertical-divider {
-    width: 56px;
+    width: 48px;
     height: 1px;
-    background: linear-gradient(90deg, rgba(196, 154, 82, 0.65), transparent);
+    background: linear-gradient(90deg, rgba(196, 154, 82, 0.7), transparent);
+  }
+
+  .hero-eyebrow {
+    font-size: 0.68rem;
+    margin-bottom: 6px;
   }
 
   .hero-title {
-    font-size: 1.55rem;
+    font-size: 1.48rem;
+    margin-bottom: 10px;
   }
 
-  .stage-arrow {
-    display: none;
+  .hero-desc {
+    font-size: 0.86rem;
+    line-height: 1.65;
+    margin-bottom: 18px;
   }
 
-  .hero-caption-box {
-    left: 14px;
-    right: 14px;
-    justify-content: space-between;
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 8px;
+  }
+
+  .hero-actions .btn-bronze,
+  .hero-actions .btn-outline {
+    min-height: 44px;
+    padding: 10px 8px;
+    font-size: 0.84rem;
+  }
+
+  /* 비주얼 하단 3등분 균등 내비게이션 */
+  .sub-nav {
+    padding: 0;
+  }
+
+  .sub-nav__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+
+  .sub-nav__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 4px;
+    margin-right: 0;
+    font-size: 0.88rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .sub-nav__list li:last-child .sub-nav__link {
+    border-right: none;
   }
 
   .sub-nav__perks {
     display: none;
   }
 
+  /* 대표 세트 스테이지: 상단 음식 사진 + 하단 가로 정리 카드 */
+  .course-stage {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .course-stage__bg {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 210px;
+  }
+
+  .course-stage__dim {
+    display: none;
+  }
+
   .course-overlay {
-    padding: 26px 20px;
-    gap: 16px;
+    width: 100%;
+    min-height: 0;
+    flex-direction: column;
+    padding: 22px 18px 20px;
+    gap: 14px;
+    border-right: none;
+    border-top: 1px solid rgba(196, 154, 82, 0.28);
+    background: linear-gradient(180deg, var(--panel-ink-soft) 0%, var(--panel-ink) 100%);
+  }
+
+  .course-overlay__title-col {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .course-vertical-name {
-    font-size: 1.2rem;
+    writing-mode: horizontal-tb;
+    letter-spacing: 0.04em;
+    font-size: 1.25rem;
   }
 
+  .course-price {
+    margin-top: 0;
+    margin-left: auto;
+    font-size: 1.08rem;
+  }
+
+  .course-overlay__line {
+    width: 100%;
+    height: 1px;
+  }
+
+  .course-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 12px;
+    font-size: 0.86rem;
+  }
+
+  .course-switcher {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .course-tab {
+    min-height: 42px;
+    padding: 9px 10px;
+    font-size: 0.84rem;
+  }
+
+  .course-note-box {
+    padding: 14px 18px;
+    background: #120f0d;
+    border-top: 1px solid rgba(196, 154, 82, 0.25);
+  }
+
+  /* 차림표 탭 & 행 */
   .menu-board {
+    padding: 18px 16px 22px;
+  }
+
+  .menu-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+  }
+
+  .menu-tab {
+    min-height: 42px;
+    padding: 8px 4px;
+    font-size: 0.8rem;
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .menu-row {
+    padding: 12px 0;
+    gap: 12px;
+  }
+
+  .menu-row h3 {
+    font-size: 0.95rem;
+  }
+
+  .menu-row p {
+    font-size: 0.8rem;
+  }
+
+  .menu-row__price {
+    font-size: 0.94rem;
+  }
+
+  /* 오시는 길 */
+  .framed-photo--location {
+    min-height: 290px;
+  }
+
+  .location-map-cta {
+    padding: 28px 16px 16px;
+  }
+
+  .location-btn-row {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 8px;
+  }
+
+  .location-btn-row .btn-bronze,
+  .location-btn-row .btn-outline {
+    min-height: 44px;
+    padding: 10px 8px;
+    font-size: 0.84rem;
+  }
+
+  .info-panel {
     padding: 20px 18px;
   }
 
   .info-item {
-    grid-template-columns: 78px 1fr;
+    grid-template-columns: 74px 1fr;
+    gap: 10px;
+    padding: 13px 0;
   }
 
+  .info-item dd strong {
+    font-size: 0.9rem;
+  }
+
+  /* 블로그 후기 카드 & 버튼 */
   .review-grid {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .review-card {
+    padding: 20px 18px 16px;
+  }
+
+  .btn-blog-toggle {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .site-footer {
+    margin-top: 52px;
+  }
+
+  .footer-inner {
+    font-size: 0.74rem;
+    gap: 8px;
   }
 
   .page-shell {
-    padding-bottom: 84px;
+    padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
   }
 
+  /* 모바일 하단 원터치 퀵바 (iOS 안전 영역 포함) */
   .mobile-dock {
     position: fixed;
     left: 0;
@@ -1493,15 +1785,21 @@ button {
     bottom: 0;
     z-index: 60;
     display: grid;
-    grid-template-columns: 1fr 1.4fr;
-    background: var(--panel-ink);
+    grid-template-columns: 1fr 1.45fr;
+    background: rgba(21, 18, 16, 0.96);
+    backdrop-filter: blur(8px);
     border-top: 1px solid var(--border-line);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
   }
 
   .mobile-dock__btn {
-    padding: 15px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 54px;
+    padding: 14px 12px;
     text-align: center;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     font-weight: 500;
     color: var(--text-light);
   }

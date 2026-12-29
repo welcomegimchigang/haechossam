@@ -51,6 +51,28 @@
     });
   });
 
+  // 모바일 터치 스와이프 지원 (히어로 슬라이더)
+  const heroSlidesEl = document.getElementById('heroSlides');
+  let touchStartX = 0;
+  heroSlidesEl?.addEventListener(
+    'touchstart',
+    (e) => {
+      touchStartX = e.changedTouches[0].clientX;
+    },
+    { passive: true }
+  );
+  heroSlidesEl?.addEventListener(
+    'touchend',
+    (e) => {
+      const diff = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(diff) > 40) {
+        goToSlide(diff < 0 ? currentSlide + 1 : currentSlide - 1);
+        resetTimer();
+      }
+    },
+    { passive: true }
+  );
+
   resetTimer();
 
   // 3. 대표 세트 스테이지 전환 (필경재 코스 상세 오버레이)
