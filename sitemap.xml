@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jejudon.kr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jejudon.kr/images/hero-grill.jpg</image:loc>
+      <image:title>해초담은제주돈 용현본점 특제 돌주물판 제주 흑돼지 구이</image:title>
+      <image:caption>특제 돌주물판 위에서 노릇하게 구워지는 제주 흑돼지와 고사리, 김치</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jejudon.kr/images/exterior-front.jpg</image:loc>
+      <image:title>해초담은제주돈 인천용현본점 매장 외관</image:title>
+      <image:caption>인천 미추홀구 용현동 해초담은제주돈 용현본점 딥그린 간판과 정면 외관</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jejudon.kr/images/table-spread.jpg</image:loc>
+      <image:title>해초담은제주돈 제주 흑돼지 특수부위 한 상</image:title>
+      <image:caption>특제 돌주물판에 구워지는 제주 흑돼지 특수부위와 묵은지, 고사리, 마늘</image:caption>
+    </image:image>
+  </url>
+</urlset>

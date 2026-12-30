@@ -15,15 +15,19 @@
 - **주요 기술 스택 / 환경**:
   - 언어 / 프레임워크: 순수 HTML5 / CSS3 / Vanilla JavaScript (빌드 도구 없이 즉시 실행 및 정적 배포 가능)
   - 폰트: Google Fonts (`Song Myung`, `Gowun Batang`, `Noto Serif KR`, `Noto Sans KR`)
-  - 배포 / 도메인: Cloudflare Workers (`haechodamjejudon`, `wrangler.jsonc` 기반 GitHub `main` 자동 배포)
+  - 배포 / 도메인: Cloudflare Workers (`haechodamjejudon`, `wrangler.jsonc` 기반 GitHub `main` 자동 배포) · 공식 도메인 `https://jejudon.kr`
   - 로컬 미리보기: 필요 시 `python -m http.server 8765` (현재 실행 중인 로컬 서버 없음)
 - **핵심 폴더 / 파일 구조**:
   ```text
   haechossam/
   ├── CONTEXT.md              # 세션 간 컨텍스트 유지용 기준 문서
-  ├── index.html              # 필경재 감성 메인 원페이지
+  ├── index.html              # 필경재 감성 메인 원페이지 (SEO 메타·OG·JSON-LD 포함)
   ├── styles.css              # 먹색·황토금·세로쓰기·반응형 스타일시트
-  ├── script.js               # 히어로 슬라이더, 세트 전환, 차림표 탭, 라이트박스
+  ├── script.js               # 히어로 슬라이더, 세트 전환, 차림표 탭
+  ├── robots.txt              # 검색 엔진 크롤러(Googlebot, Yeti 등) 허용 및 사이트맵 경로
+  ├── sitemap.xml             # 메인 페이지 및 대표 이미지 3종 이미지 사이트맵
+  ├── favicon.svg             # 먹색·황토금·붉은 豚 낙관 브랜드 SVG 파비콘
+  ├── site.webmanifest        # PWA / 웹 앱 매니페스트
   └── images/
       ├── hero-grill.jpg      # 특제 돌주물판 제주 흑돼지 구이 (메인 히어로)
       ├── table-spread.jpg    # 제주 흑돼지 특수부위·묵은지·고사리 돌주물판 구이 (워터마크 없는 깨끗한 사진으로 교체 완료)
@@ -92,26 +96,26 @@
 ---
 
 ## 4. 현재 상태
-- **최종 업데이트**: `2026-12-29`
-- **현재 단계**: 모바일(360px·390px)·데스크톱(1280px) 전면 최적화 및 Cloudflare Workers 자동 배포 완료
+- **최종 업데이트**: `2026-12-30`
+- **현재 단계**: 공식 도메인 `https://jejudon.kr` 기준 구글·네이버 SEO 최적화 및 구조화 데이터(JSON-LD) 적용 완료
 - **완료된 작업**:
   - 필경재(`philkyungjae.co.kr`) 실제 디자인(먹색 질감·황토금·세로쓰기 액자형 프레임·2단 수평선 푸터) 반영 및 히어로 40% 비중 조정
   - 사용자 업로드 사진 4장 반영, `OVERVIEW`·`GALLERY`·단품 3인분 안내 제거로 초간결 원페이지 완성
   - 하단 네이버 블로그 후기 3개 카드(그린 포인트) + 네이버 블로그 리뷰 바로가기 버튼 배치
   - 모바일 전면 최적화: 상단 선명한 음식 사진 + 하단 먹색 카드(히어로/대표 세트), 히어로 터치 스와이프, 3등분 균등 탭/내비, `44px+` 터치 영역, iOS `safe-area-inset-bottom` 대응
   - Cloudflare Workers 정적 배포용 `wrangler.jsonc`(`haechodamjejudon`) 및 `.assetsignore` 구성 완료
+  - 구글·네이버 SEO 최적화(`https://jejudon.kr`): `robots.txt`, `sitemap.xml`(이미지 사이트맵 포함), `favicon.svg`, `site.webmanifest` 생성 및 `index.html` 메타·Canonical·hreflang·OG·Twitter Card·`WebSite`+`Restaurant` JSON-LD·이미지 `width`/`height`/`fetchpriority`/`loading` 속성·`.sr-only` 접근성 보강 완료
 - **진행 중인 작업**:
-  - 사용자 피드백 반영 및 추가 수정 대기
+  - 구글 서치콘솔 및 네이버 서치어드바이저 소유권 인증 코드 발급·반영 대기
 - **막힌 이슈 / Blocker**:
   - 없음
 
 ---
 
 ## 5. 다음 할 일 (Next Steps)
-- [ ] 구현된 시안(`http://localhost:8765`) 확인 후 문구·메뉴 가격·디자인 세부 수정 반영
+- [ ] 구글 서치콘솔 및 네이버 서치어드바이저에서 소유권 확인 메타 태그 발급 후 `index.html` 주석 해제·반영 및 `https://jejudon.kr/sitemap.xml` 제출
 - [ ] 어머님께 받은 원본 사진(특히 텍스트 없는 한 상 차림 사진)이나 로고 파일이 추가되면 `images/` 교체
 - [ ] 정기 휴무일·최신 메뉴 가격 변동 여부 최종 확인
-- [ ] 무료 정적 호스팅(GitHub Pages / Netlify / Vercel 등) 배포 및 필요 시 커스텀 도메인 연결
 
 ---
 
@@ -135,6 +139,7 @@
 ## 8. 작업 로그 (Work Log)
 > 최신 항목이 위로 오도록 기록합니다.
 
+- **2026-12-30**: 공식 도메인 `https://jejudon.kr` 기준 구글·네이버 SEO 최적화 완료 (`robots.txt`, `sitemap.xml`, `favicon.svg`, `site.webmanifest` 생성, `index.html` 메타/OG/Twitter/JSON-LD/이미지 성능 속성 및 `styles.css` `.sr-only` 추가)
 - **2026-12-29**: 모바일 전면 최적화(상단 사진+하단 카드, 터치 스와이프, 3등분 균등 탭, iOS 안전 영역) 및 360px/390px/1280px QA 완료 후 GitHub 푸시
 - **2026-12-29**: `OVERVIEW` 섹션 전체 제거 (Hero → 차림표 → 오시는 길 → 블로그 후기 초간결 구성 완성)
 - **2026-12-29**: 블로그 후기를 대표 3개 카드 + 네이버 블로그 리뷰 바로가기 버튼(`블로그 후기 더보기`) 구조로 단순화, 네이버 블로그 그린 포인트 적용 및 하단 박스/인스타그램 요소 제거
